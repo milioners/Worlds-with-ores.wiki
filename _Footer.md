@@ -1,0 +1,1 @@
+[Crafting Charcoal Lighter](https://github.com/milioners/Worlds-with-ores/wiki/Coal-lighter)
