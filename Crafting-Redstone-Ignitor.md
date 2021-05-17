@@ -1,3 +1,3 @@
-Crafting Redstone ignitor
+Crafting Redstone Ignitor
 ***
-![Crafting Redstone ignitor](https://github.com/milioners/Worlds-with-ores/blob/main/2021-05-17_16.06.13.png?raw=true)
+![Crafting Redstone Ignitor](https://github.com/milioners/Worlds-with-ores/blob/main/2021-05-17_16.06.13.png?raw=true)
