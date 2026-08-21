@@ -1,23 +1,25 @@
 ﻿# Industrial Worlds
 
-These dimensions appear when the matching mod is installed. Base terrain is **soft-filled** with that mod’s ore so you get large industrial mining spaces.
+These dimensions appear when the matching mod is installed. Base terrain is **soft-filled** with a **weighted mix of that mod’s ores** — the primary ore stays dominant, others appear as secondary fill and dense veins.
+
+Igniters show a gold **Requires: &lt;Mod&gt;** tooltip.
 
 ## Compat portals
 
-| World | Required mod | Typical frame |
-|-------|--------------|---------------|
-| Zinc | Create | Zinc block (mod) |
-| Osmium | Mekanism | Osmium block |
-| Aluminum | Immersive Engineering | Aluminum block |
-| Silver | Thermal Series | Silver block |
-| Yellorium | Extreme Reactors | Yellorium block |
-| Certus | Applied Energistics 2 | Quartz block |
+| World | Required mod | Terrain mix (primary-dominant) |
+|-------|--------------|--------------------------------|
+| Zinc | Create | Zinc (+ deepslate zinc) |
+| Osmium | Mekanism | Osmium + tin, lead, uranium, fluorite |
+| Aluminum | Immersive Engineering | Aluminum + lead, silver, nickel, uranium |
+| Silver | Thermal Series | Silver + tin, lead, nickel, copper, niter, cinnabar, apatite, gems |
+| Yellorium | Extreme Reactors | Yellorite + anglesite / benitoite |
+| Certus | Applied Energistics 2 | Quartz ores + rare budding quartz |
 
-If the mod is **missing**, the soft-fill falls back to solid vanilla terrain so the world still loads.
+If the mod is **missing**, soft-fill falls back to solid vanilla terrain so the world still loads.
 
-## Soft fill
+## Soft fill (1.3.0+)
 
-On chunk generation, stone-like blocks are replaced with the industrial ore. Decorative netherbrick veins are rare accents and should not turn the world into “blob soup”.
+On chunk generation, stone-like blocks are replaced from a weighted ore list. Decorative netherbrick veins remain rare accents. Extra dense compat veins reinforce “all ores of this mod” visibility.
 
 > **Worldgen note:** Changes apply to **new chunks**. Create a new world or explore unexplored areas after updating.
 

@@ -17,7 +17,7 @@
 
 ### Quick links
 
-- **Latest release:** [1.2.2-1.20.1](https://github.com/milioners/Worlds-with-ores/releases/tag/1.2.2-1.20.1)
+- **Latest release:** [1.3.0-1.20.1](https://github.com/milioners/Worlds-with-ores/releases/tag/1.3.0-1.20.1)
 - **Source:** [GitHub repository](https://github.com/milioners/Worlds-with-ores)
 - **CurseForge:** upload the `1.2.2` JAR from releases / `dist/curseforge`
 

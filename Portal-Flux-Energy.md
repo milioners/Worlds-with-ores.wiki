@@ -42,22 +42,23 @@ The **weakest** of the four coils sets reactor output.
 
 - **Fuel** — portal catalysts / ingots (see fuels in-game)
 - **Coolant** — Flux Coolant Cells (auto-used when hot)
-- **Modules** — Output / Efficiency / Cooling / Capacity (one each)
+- **Modules** — 8 typed slots in a 2×4 bay
+- **Port transfer** — live FE/t pushed through the energy port
 - **Power** — 25% / 50% / 75% / 100%
 - **AUTO** — stop generation when storage is full
 - **Hologram** — cycle structure overlay
 
-At **1000** heat the reactor safely shuts down until it cools to **550**.
+At base **1000** heat (or **1200** with Heat Cap) the reactor safely shuts down until it cools to **550**.
 
 ## Machine chain
 
 1. **Flux Reactor** generates FE into its buffer / port  
-2. Pull FE from the **Energy Port** with cables  
+2. Pull FE from the **Energy Port** with cables (output only)  
 3. Store in **Flux Cell**  
 4. Charge tools in **Flux Charger**  
 5. **Portal Flux Pickaxe** spends FE instead of durability  
 
-## Modules
+## Modules (1.3.0 — 8 slots)
 
 | Module | Effect |
 |--------|--------|
@@ -65,6 +66,10 @@ At **1000** heat the reactor safely shuts down until it cools to **550**.
 | Efficiency | +25% fuel lifetime |
 | Cooling | +5 heat dissipation / tick |
 | Capacity | +1,000,000 FE buffer |
+| Heat Cap | +200 max heat before shutdown |
+| Overclock | +50% FE/t, more heat, less efficiency |
+| Transfer | +100% energy port push rate |
+| Safeguard | earlier coolant inject + softer near-max cooling |
 
 ---
 
