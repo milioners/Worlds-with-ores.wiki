@@ -27,10 +27,16 @@ The **weakest** of the four coils sets reactor output.
 | Tier | FE/t (base) | How to unlock |
 |------|-------------|---------------|
 | T1 Basic | 160 | Default coil |
-| T2 Advanced | 320 | Right-click coil with **Advanced Coil Upgrade** |
-| T3 Quantum | 640 | Right-click **Advanced** coil with **Quantum Coil Upgrade** |
+| T2 Advanced | 320 | **Advanced Coil Upgrade** |
+| T3 Quantum | 640 | **Quantum Coil Upgrade** |
 
-**Upgrade all four coils** the same way. Holding the wrong upgrade shows an action-bar hint.
+### How to upgrade (1.2.3+)
+
+1. Hold the upgrade item.
+2. **Right-click any reactor part** (coil, casing, glass, port, or controller).
+3. All matching coils upgrade at once (1 item per coil). Keep 4 upgrades for a full tier.
+4. **Shift + right-click** a single coil to upgrade only that one.
+5. You get an action-bar message, sound, and particles.
 
 ## Reactor GUI
 
