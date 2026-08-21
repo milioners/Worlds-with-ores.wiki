@@ -1,14 +1,11 @@
-[Crafting Charcoal Ignitor](https://github.com/milioners/Worlds-with-ores/wiki/Coal-Ignitor)
-***
-[Crafting Diamond Ignitor](https://github.com/milioners/Worlds-with-ores/wiki/Crafting-Diamond-Ignitor)
-***
-[Crafting Emerald Ignitor](https://github.com/milioners/Worlds-with-ores/wiki/Crafting-Emerald-Ignitor)
-***
-[Crafting Gold Ignitor](https://github.com/milioners/Worlds-with-ores/wiki/Crafting-Gold-Ignitor)
-***
-[Crafting Iron Ignitor](https://github.com/milioners/Worlds-with-ores/wiki/Crafting-Iron-Ignitor)
-***
-[Crafting Lapis Ignitor](https://github.com/milioners/Worlds-with-ores/wiki/Crafting-Lapis-Ignitor)
-***
-[Crafting Redstone Ignitor](https://github.com/milioners/Worlds-with-ores/wiki/Crafting-Redstone-Ignitor)
-***
+﻿<p align="center">
+  <sub>
+    Worlds with ores · Forge 1.20.1 ·
+    <a href="https://github.com/milioners/Worlds-with-ores">GitHub</a> ·
+    <a href="https://github.com/milioners/Worlds-with-ores/releases">Releases</a> ·
+    <a href="Home">EN / RU hub</a>
+  </sub>
+</p>
+<p align="center">
+  <sub>Portal Flux Energy is Work in Progress. Portals, worlds, and Lava Obsidian gear are the stable feature set.</sub>
+</p>
